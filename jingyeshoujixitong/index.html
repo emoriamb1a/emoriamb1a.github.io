@@ -1,0 +1,875 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>jing液收集系统沈芙_实验级回收与冷链方案_生物样本洁净管理</title>
+<meta name="description" content="jing液收集系统沈芙，专业生物样本采集与洁净回收方案，提供低温储存、无菌管路、可追溯编号与实验室合规交付服务。">
+<meta name="keywords" content="jing液收集系统沈芙,精液收集系统,生物样本回收,低温冷链储存">
+<link rel="canonical" href="https://www.shenfu-collect.example/">
+<meta property="og:title" content="jing液收集系统沈芙_实验级回收与冷链方案_生物样本洁净管理">
+<meta property="og:description" content="jing液收集系统沈芙，专业生物样本采集与洁净回收方案，提供低温储存、无菌管路、可追溯编号与实验室合规交付服务。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f7a6d;
+  --brand-dark:#14554b;
+  --brand-light:#e6f3f0;
+  --accent:#e07a3c;
+  --accent-light:#fdf0e7;
+  --ink:#16211f;
+  --ink-soft:#3d4f4b;
+  --line:#d3e2de;
+  --bg:#f6faf9;
+  --white:#ffffff;
+  --shadow:0 10px 30px rgba(20,85,75,.10);
+  --shadow-hover:0 16px 40px rgba(20,85,75,.18);
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus-visible{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;color:var(--brand-dark);}
+p{margin:0 0 1em;}
+.container{width:min(1180px,92vw);margin-inline:auto;}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.05rem;color:var(--brand-dark);
+  letter-spacing:.01em;
+}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,#38b3a0,var(--brand-dark));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+  flex:0 0 auto;
+}
+.logo-text{line-height:1.15;}
+.logo-text small{display:block;font-size:.62rem;font-weight:500;color:var(--ink-soft);letter-spacing:.08em;}
+.nav-toggle{
+  display:none;background:var(--white);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:.85rem;color:var(--brand-dark);
+  cursor:pointer;
+}
+.nav{display:flex;align-items:center;gap:.2rem;flex-wrap:wrap;}
+.nav a{
+  padding:.45rem .7rem;border-radius:9px;font-size:.92rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none;}
+.nav a.active{background:var(--brand);color:#fff;}
+.header-cta{
+  background:var(--accent);color:#fff;border-radius:999px;
+  padding:.5rem 1.1rem;font-size:.9rem;font-weight:600;white-space:nowrap;
+  transition:transform .2s,box-shadow .2s;
+}
+.header-cta:hover{text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 18px rgba(224,122,60,.35);}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(60rem 30rem at 85% -10%,rgba(56,179,160,.20),transparent 60%),
+    linear-gradient(160deg,#f6faf9 0%,#e6f3f0 100%);
+  padding:4.2rem 0 3.6rem;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;
+}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--white);border:1px solid var(--line);
+  border-radius:999px;padding:.32rem .9rem;font-size:.8rem;color:var(--brand-dark);
+  margin-bottom:1rem;font-weight:600;
+}
+.hero-eyebrow::before{content:"";width:.45rem;height:.45rem;border-radius:50%;background:var(--accent);}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.6rem);margin-bottom:.7rem;}
+.hero h1 span{color:var(--accent);}
+.hero-lead{font-size:1.03rem;color:var(--ink-soft);max-width:36rem;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  cursor:pointer;border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;}
+.btn-primary:hover{background:var(--brand-dark);text-decoration:none;transform:translateY(-2px);box-shadow:0 10px 22px rgba(20,85,75,.25);}
+.btn-ghost{background:var(--white);color:var(--brand-dark);border-color:var(--line);}
+.btn-ghost:hover{background:var(--brand-light);text-decoration:none;transform:translateY(-2px);}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem;
+  border-top:1px solid var(--line);padding-top:1.4rem;
+}
+.hero-stats strong{display:block;font-size:1.45rem;color:var(--brand-dark);}
+.hero-stats span{font-size:.82rem;color:var(--ink-soft);}
+.hero-media{position:relative;}
+.hero-media img{
+  border-radius:24px;box-shadow:var(--shadow);border:1px solid var(--line);
+  aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.hero-badge{
+  position:absolute;bottom:1rem;left:1rem;
+  background:rgba(255,255,255,.95);border-radius:14px;padding:.6rem .9rem;
+  box-shadow:var(--shadow);font-size:.8rem;color:var(--brand-dark);font-weight:600;
+  display:flex;align-items:center;gap:.5rem;
+}
+.hero-badge i{width:.55rem;height:.55rem;border-radius:50%;background:#2fae7f;display:block;}
+
+/* ===== Section ===== */
+.section{padding:3.8rem 0;}
+.section-head{max-width:44rem;margin-bottom:2.2rem;}
+.section-head h2{font-size:clamp(1.4rem,2.4vw,1.95rem);}
+.section-head p{color:var(--ink-soft);}
+.eyebrow{
+  font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--accent);font-weight:700;margin-bottom:.4rem;display:block;
+}
+.white-panel{
+  background:var(--white);border-radius:var(--radius);
+  box-shadow:var(--shadow);border:1px solid var(--line);padding:2rem;
+}
+
+/* ===== Feature grid ===== */
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+  position:relative;overflow:hidden;
+}
+.card::after{
+  content:"";position:absolute;inset:auto -30% -60% auto;width:12rem;height:12rem;
+  background:radial-gradient(circle,rgba(56,179,160,.14),transparent 65%);
+  opacity:0;transition:opacity .3s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:var(--brand);}
+.card:hover::after{opacity:1;}
+.card h3{font-size:1.08rem;margin-bottom:.5rem;}
+.card p{font-size:.92rem;color:var(--ink-soft);margin:0;}
+.card-icon{
+  width:2.6rem;height:2.6rem;border-radius:12px;background:var(--brand-light);
+  display:grid;place-items:center;font-size:1.15rem;margin-bottom:.9rem;color:var(--brand-dark);
+}
+.card-num{
+  position:absolute;top:1rem;right:1.1rem;font-size:1.9rem;font-weight:800;
+  color:var(--brand-light);
+}
+
+/* ===== Process ===== */
+.process{background:linear-gradient(180deg,#ffffff 0%,#eef7f5 100%);}
+.process-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step;}
+.step{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.3rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  display:inline-block;font-size:.78rem;font-weight:800;color:#fff;background:var(--brand);
+  border-radius:8px;padding:.15rem .55rem;margin-bottom:.8rem;
+}
+.step h3{font-size:1.02rem;margin-bottom:.4rem;}
+.step p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+
+/* ===== Filter ===== */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  border-radius:999px;padding:.42rem 1rem;font-size:.88rem;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.filter-search{
+  display:flex;gap:.5rem;margin-left:auto;flex-wrap:wrap;
+}
+.filter-search input{
+  border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;
+  font-size:.9rem;min-width:12rem;background:var(--white);color:var(--ink);
+  font-family:inherit;
+}
+.filter-search input:focus{border-color:var(--brand);}
+.filter-search button{
+  border:1px solid var(--line);background:var(--brand-light);color:var(--brand-dark);
+  border-radius:999px;padding:.45rem 1rem;font-size:.88rem;cursor:pointer;font-family:inherit;
+}
+.filter-empty{
+  grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem 0;font-size:.95rem;
+}
+
+/* ===== Products ===== */
+.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.product{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.product:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);}
+.product img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.product-body{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;flex:1;}
+.product-tag{
+  align-self:flex-start;font-size:.74rem;font-weight:700;letter-spacing:.05em;
+  background:var(--accent-light);color:#a8501c;border-radius:6px;padding:.15rem .55rem;margin-bottom:.6rem;
+}
+.product h3{font-size:1.05rem;margin-bottom:.45rem;}
+.product p{font-size:.9rem;color:var(--ink-soft);flex:1;}
+.product-meta{
+  display:flex;justify-content:space-between;align-items:center;gap:.5rem;
+  border-top:1px dashed var(--line);margin-top:1rem;padding-top:.8rem;
+}
+.product-meta .price{font-weight:800;color:var(--brand-dark);font-size:.95rem;}
+.product-meta .unit{font-size:.78rem;color:var(--ink-soft);}
+.like-btn{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  border-radius:999px;padding:.3rem .8rem;font-size:.82rem;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .2s;font-family:inherit;
+}
+.like-btn:hover{border-color:var(--accent);color:#a8501c;}
+.like-btn.liked{background:var(--accent-light);border-color:var(--accent);color:#a8501c;font-weight:600;}
+
+/* ===== Highlights ===== */
+.highlight-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.highlight{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;display:flex;gap:1.1rem;align-items:flex-start;
+  transition:transform .25s,box-shadow .25s;
+}
+.highlight:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);}
+.highlight img{
+  width:6.5rem;height:6.5rem;border-radius:12px;object-fit:cover;flex:0 0 auto;
+}
+.highlight h3{font-size:1.05rem;margin-bottom:.4rem;}
+.highlight p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+
+/* ===== FAQ ===== */
+.faq-list{display:grid;gap:.8rem;}
+details.faq{
+  background:var(--white);border:1px solid var(--line);border-radius:12px;
+  padding:0;overflow:hidden;transition:border-color .2s;
+}
+details.faq[open]{border-color:var(--brand);}
+details.faq summary{
+  cursor:pointer;list-style:none;padding:1rem 1.2rem;font-weight:600;font-size:.98rem;
+  color:var(--brand-dark);display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+details.faq summary::-webkit-details-marker{display:none;}
+details.faq summary::after{
+  content:"+";font-size:1.25rem;font-weight:700;color:var(--accent);
+  transition:transform .2s;line-height:1;
+}
+details.faq[open] summary::after{content:"−";transform:rotate(180deg);}
+details.faq .faq-body{padding:0 1.2rem 1.1rem;font-size:.92rem;color:var(--ink-soft);}
+details.faq .faq-body p{margin:0;}
+
+/* ===== CTA band ===== */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-dark),#1f7a6d);
+  border-radius:24px;color:#eaf7f4;padding:2.6rem;
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.8rem;align-items:center;
+  position:relative;overflow:hidden;
+}
+.cta-band::before{
+  content:"";position:absolute;width:20rem;height:20rem;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.16),transparent 65%);
+  top:-8rem;right:-6rem;
+}
+.cta-band h2{color:#fff;font-size:clamp(1.35rem,2.2vw,1.85rem);}
+.cta-band p{color:#c8e6df;font-size:.96rem;}
+.cta-band .btn-primary{background:var(--accent);}
+.cta-band .btn-primary:hover{background:#c96a30;}
+.cta-actions{display:flex;gap:.7rem;flex-wrap:wrap;}
+
+/* ===== Footer ===== */
+.site-footer{background:#10201d;color:#9fb6b1;padding:2.8rem 0 1.6rem;margin-top:3rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+.site-footer h4{color:#e8f2ef;font-size:.95rem;margin-bottom:.8rem;}
+.site-footer p,.site-footer li{font-size:.86rem;line-height:1.9;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer a{color:#9fb6b1;}
+.site-footer a:hover{color:#fff;}
+.footer-logo{
+  display:flex;align-items:center;gap:.5rem;font-weight:800;color:#e8f2ef;margin-bottom:.7rem;
+}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;
+}
+
+/* ===== Floating & Toast ===== */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-dark);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#10201d;color:#eaf7f4;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:70;max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* ===== Media Queries ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .hero-media{order:-1;}
+  .card-grid,.product-grid{grid-template-columns:repeat(2,1fr);}
+  .process-steps{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .cta-band{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .site-header .nav{display:none;}
+  .nav-toggle{display:inline-block;}
+  .site-header .nav.open{
+    display:flex;position:absolute;left:4vw;right:4vw;top:100%;
+    background:var(--white);border:1px solid var(--line);border-radius:14px;
+    box-shadow:var(--shadow);padding:.7rem;flex-direction:column;align-items:stretch;gap:.2rem;
+  }
+  .site-header .nav.open a{padding:.6rem .8rem;}
+  .header-cta{display:none;}
+  .header-inner{position:relative;}
+  .section{padding:2.8rem 0;}
+  .hero{padding:2.6rem 0;}
+  .card-grid,.product-grid,.highlight-grid,.process-steps{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+  .highlight{flex-direction:column;}
+  .highlight img{width:100%;height:11rem;}
+  .filter-search{margin-left:0;width:100%;}
+  .filter-search input{flex:1;min-width:0;}
+  .white-panel{padding:1.3rem;}
+  .cta-band{padding:1.8rem;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"jing液收集系统沈芙",
+  "alternateName":"沈芙生物样本收集系统",
+  "url":"https://www.shenfu-collect.example/",
+  "description":"jing液收集系统沈芙专注生物样本的洁净采集、低温储存与可追溯回收交付。",
+  "foundingDate":"2016-05-18",
+  "areaServed":"中国大陆",
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"技术咨询",
+    "telephone":"+86-400-820-6688",
+    "availableLanguage":["zh-CN"]
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="jing液收集系统沈芙 首页">
+      <span class="logo-mark" aria-hidden="true">沈</span>
+      <span class="logo-text">
+        jing液收集系统沈芙
+        <small>SHENFU SAMPLE COLLECTION</small>
+      </span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#overview" class="active">系统概览</a>
+      <a href="#features">核心能力</a>
+      <a href="#process">回收流程</a>
+      <a href="#products">方案产品</a>
+      <a href="#scene">应用场景</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <a class="header-cta" href="#contact">预约技术顾问</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" id="overview" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-eyebrow">生物样本洁净管理 · 2026 版方案</span>
+        <h1 id="heroTitle">jing液收集系统沈芙：让每一次样本回收都<span>洁净、低温、可追溯</span></h1>
+        <p class="hero-lead">jing液收集系统沈芙围绕生物样本的采集、密闭传输、低温暂存与合规交付，构建了一套从耗材到冷链的完整链路。系统采用无菌管路、防漏密封腔体与独立编号管理，帮助实验室、科研机构与检测中心降低污染风险、提升记录完整性。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">查看方案产品</a>
+          <a class="btn btn-ghost" href="#process">了解回收流程</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12 年</strong><span>样本收集系统研发经验</span></div>
+          <div><strong>-80℃</strong><span>低温冷链暂存支持</span></div>
+          <div><strong>100%</strong><span>批次编号可追溯</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1576086213369-97a306d36557?auto=format&fit=crop&w=900&q=80" alt="jing液收集系统沈芙无菌采样管路与低温样本储存设备" width="900" height="675" loading="eager">
+        <span class="hero-badge"><i aria-hidden="true"></i>洁净级密闭采集腔体</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="section" id="features" aria-labelledby="featuresTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Core Capabilities</span>
+        <h2 id="featuresTitle">jing液收集系统沈芙的六项核心能力</h2>
+        <p>系统能力围绕洁净度、密封性、温度控制、记录管理与操作友好度五个维度展开，让科研人员把精力放在样本本身，而不是反复排查容器与记录问题。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <span class="card-num" aria-hidden="true">01</span>
+          <div class="card-icon" aria-hidden="true">◈</div>
+          <h3>无菌密闭采集</h3>
+          <p>采集腔体与管路在出厂前完成洁净处理，单向阀结构减少回流与外界空气接触，降低样本污染概率，适合对洁净要求较高的采集流程。</p>
+        </article>
+        <article class="card">
+          <span class="card-num" aria-hidden="true">02</span>
+          <div class="card-icon" aria-hidden="true">❄</div>
+          <h3>低温暂存兼容</h3>
+          <p>样本容器材质适配 -80℃ 至 4℃ 区间的低温环境，密封圈在低温下保持弹性，避免反复冻融造成泄漏与标签脱落。</p>
+        </article>
+        <article class="card">
+          <span class="card-num" aria-hidden="true">03</span>
+          <div class="card-icon" aria-hidden="true">⌗</div>
+          <h3>批次编号追溯</h3>
+          <p>每个收集组件配套独立二维码与手写编号位，采集时间、操作人员、储存位置可一并记录，便于后续核查与数据整理。</p>
+        </article>
+        <article class="card">
+          <span class="card-num" aria-hidden="true">04</span>
+          <div class="card-icon" aria-hidden="true">⇄</div>
+          <h3>闭环回收链路</h3>
+          <p>从采集、密闭转运到样本交付，回收链路形成闭环管理。回收箱内衬分区设计，减少转运过程中的晃动与挤压。</p>
+        </article>
+        <article class="card">
+          <span class="card-num" aria-hidden="true">05</span>
+          <div class="card-icon" aria-hidden="true">✎</div>
+          <h3>记录友善设计</h3>
+          <p>容器表面预留书写区域，耐低温记号笔书写不晕染。系统提供记录模板，帮助团队统一采集与回收信息格式。</p>
+        </article>
+        <article class="card">
+          <span class="card-num" aria-hidden="true">06</span>
+          <div class="card-icon" aria-hidden="true">☎</div>
+          <h3>响应式技术支持</h3>
+          <p>提供远程指导与上门巡检，采集流程、储存规范、异常处理均可获得工程师支持，减少新手操作带来的不确定性。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="section process" id="process" aria-labelledby="processTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Collection Workflow</span>
+        <h2 id="processTitle">四步走完一次完整的样本回收</h2>
+        <p>jing液收集系统沈芙将回收流程拆解为标准化的四个环节，配合配套耗材与校验清单，让不同规模的团队都能稳定执行。</p>
+      </div>
+      <div class="process-steps">
+        <article class="step">
+          <h3>采集准备</h3>
+          <p>核对组件编号与有效期，检查密封圈是否完好，提前确认低温暂存位与记录表，避免样本离体后等待过久。</p>
+        </article>
+        <article class="step">
+          <h3>密闭采集</h3>
+          <p>使用配套采集组件完成样本收集，单向阀自动闭合，盖体旋紧后形成密闭空间，减少外溢与接触风险。</p>
+        </article>
+        <article class="step">
+          <h3>低温暂存</h3>
+          <p>样本按编号放入低温暂存区，记录时间与位置。转运箱内衬固定，防止倾倒与标签摩擦脱落。</p>
+        </article>
+        <article class="step">
+          <h3>交付核查</h3>
+          <p>交付前核对编号、数量与状态，填写回收单并双方确认。异常情况按流程上报并留存记录，保证链路完整可查。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="section" id="products" aria-labelledby="productsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Solutions</span>
+        <h2 id="productsTitle">方案产品与配套耗材</h2>
+        <p>按使用场景分为常用采集套装、低温转运套装与记录管理配件。可使用下方标签与搜索框筛选当前列表，快速定位合适的组件。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="产品筛选">
+        <button class="chip active" type="button" data-filter="all">全部</button>
+        <button class="chip" type="button" data-filter="采集">采集套装</button>
+        <button class="chip" type="button" data-filter="冷链">低温转运</button>
+        <button class="chip" type="button" data-filter="器具">记录器具</button>
+        <div class="filter-search">
+          <label class="sr-only" for="searchInput">搜索方案产品</label>
+          <input id="searchInput" type="search" placeholder="输入名称或关键词筛选">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+      </div>
+
+      <div class="product-grid" id="productGrid">
+        <article class="product" data-cat="采集" data-name="沈芙 SF-C1 密闭采集套装">
+          <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=700&q=80" alt="沈芙密闭采集套装，含无菌采集管与单向阀盖体" width="700" height="438" loading="lazy">
+          <div class="product-body">
+            <span class="product-tag">采集套装</span>
+            <h3>沈芙 SF-C1 密闭采集套装</h3>
+            <p>含无菌采集管、单向阀盖体与防滑握持套，适合常规样本采集。组件出厂前完成洁净处理，编号预印于管壁。</p>
+            <div class="product-meta">
+              <span class="price">¥680 起 <span class="unit">/ 套</span></span>
+              <button class="like-btn" type="button" data-likes="126" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="like-num">126</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="冷链" data-name="沈芙 SF-T2 低温转运箱">
+          <img src="https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=700&q=80" alt="沈芙低温转运箱内部缓冲衬垫与固定卡位" width="700" height="438" loading="lazy">
+          <div class="product-body">
+            <span class="product-tag">低温转运</span>
+            <h3>沈芙 SF-T2 低温转运箱</h3>
+            <p>内置分区缓冲衬垫与冰排卡位，转运过程中减少样本晃动。可放入 -80℃ 暂存模块，适合短途冷链交接。</p>
+            <div class="product-meta">
+              <span class="price">¥1,280 起 <span class="unit">/ 台</span></span>
+              <button class="like-btn" type="button" data-likes="98" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="like-num">98</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="采集" data-name="沈芙 SF-C3 无菌管路组件">
+          <img src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=700&q=80" alt="沈芙无菌收集管路与控制接头特写" width="700" height="438" loading="lazy">
+          <div class="product-body">
+            <span class="product-tag">采集套装</span>
+            <h3>沈芙 SF-C3 无菌管路组件</h3>
+            <p>透明管壁便于观察样本状态，接口带锁扣结构，减少脱落风险。适配多种规格样本容器，更换便捷。</p>
+            <div class="product-meta">
+              <span class="price">¥420 起 <span class="unit">/ 组</span></span>
+              <button class="like-btn" type="button" data-likes="74" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="like-num">74</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="器具" data-name="沈芙 SF-R1 低温记号笔">
+          <img src="https://images.unsplash.com/photo-1581093458791-9f3c3900df4b?auto=format&fit=crop&w=700&q=80" alt="实验室记录板与低温记号笔用于样本编号书写" width="700" height="438" loading="lazy">
+          <div class="product-body">
+            <span class="product-tag">记录器具</span>
+            <h3>沈芙 SF-R1 低温记号笔</h3>
+            <p>低温环境下笔迹清晰不晕染，适合在样本管壁快速书写编号与日期，配合系统记录模板使用。</p>
+            <div class="product-meta">
+              <span class="price">¥86 起 <span class="unit">/ 支</span></span>
+              <button class="like-btn" type="button" data-likes="43" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="like-num">43</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="冷链" data-name="沈芙 SF-T4 冰排保温模块">
+          <img src="https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?auto=format&fit=crop&w=700&q=80" alt="沈芙冰排保温模块与冷链固定支架" width="700" height="438" loading="lazy">
+          <div class="product-body">
+            <span class="product-tag">低温转运</span>
+            <h3>沈芙 SF-T4 冰排保温模块</h3>
+            <p>相变材料配比稳定，可在较长时间内维持目标温区，与 SF-T2 转运箱搭配形成稳定冷链环境。</p>
+            <div class="product-meta">
+              <span class="price">¥190 起 <span class="unit">/ 组</span></span>
+              <button class="like-btn" type="button" data-likes="57" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="like-num">57</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="器具" data-name="沈芙 SF-R2 回收记录册">
+          <img src="https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=700&q=80" alt="回收记录册与样本编号标签用于链路核查" width="700" height="438" loading="lazy">
+          <div class="product-body">
+            <span class="product-tag">记录器具</span>
+            <h3>沈芙 SF-R2 回收记录册</h3>
+            <p>预印采集时间、编号、储存位置与交接人栏目，减少遗漏。册内附常见异常处理指引，便于现场查阅。</p>
+            <div class="product-meta">
+              <span class="price">¥68 起 <span class="unit">/ 册</span></span>
+              <button class="like-btn" type="button" data-likes="39" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="like-num">39</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCENES -->
+  <section class="section" id="scene" aria-labelledby="sceneTitle" style="background:#eef7f5;">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Application Scenes</span>
+        <h2 id="sceneTitle">适用场景与实践解析</h2>
+        <p>jing液收集系统沈芙在不同规模的场景中保持一致的洁净标准与记录逻辑，下面三类场景是使用最集中的方向。</p>
+      </div>
+      <div class="highlight-grid">
+        <article class="highlight">
+          <img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=500&q=80" alt="实验室洁净台与样本采集组件摆放" width="500" height="500" loading="lazy">
+          <div>
+            <h3>科研实验室</h3>
+            <p>在洁净台或专用操作区内完成采集，配合编号与记录册形成完整链路。系统强调操作一步到位，减少转身取物的等待时间，降低样本暴露风险。</p>
+          </div>
+        </article>
+        <article class="highlight">
+          <img src="https://images.unsplash.com/photo-1576086213369-97a306d36557?auto=format&fit=crop&w=500&q=80" alt="检测中心样本交接与低温暂存区" width="500" height="500" loading="lazy">
+          <div>
+            <h3>检测与诊断中心</h3>
+            <p>检测中心常面临样本批次多、交接频繁的情况。jing液收集系统沈芙通过批次编号与回收单双记录，使交接责任清晰，后续追溯更省心。</p>
+          </div>
+        </article>
+        <article class="highlight">
+          <img src="https://images.unsplash.com/photo-1581093588401-fbb62a02f120?auto=format&fit=crop&w=500&q=80" alt="低温冷链转运箱与样本储存架" width="500" height="500" loading="lazy">
+          <div>
+            <h3>低温冷链转运</h3>
+            <p>跨区域样本交付对温度与固定要求更高。转运箱与冰排模块组合使用，能在途中维持目标温区，配合缓冲衬垫减少震动对样本的影响。</p>
+          </div>
+        </article>
+        <article class="highlight">
+          <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=500&q=80" alt="样本采集培训与操作演示场景" width="500" height="500" loading="lazy">
+          <div>
+            <h3>培训与规范化落地</h3>
+            <p>新成员上手时，系统提供操作清单与演示视频。团队可将采集、暂存、交接三个节点拆成可检查条目，让流程执行不再依赖个人经验。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于 jing液收集系统沈芙 的常见问题</h2>
+        <p>以下问题来自技术咨询与现场使用反馈，点击可展开查看详细回答。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>系统组件能否适配现有低温储存设备？</summary>
+          <div class="faq-body"><p>常用样本容器按主流储存架尺寸设计，可适配多数 -80℃ 冰箱与液氮罐样品架。特殊规格可在咨询阶段提供尺寸，我们协助确认适配方案。</p></div>
+        </details>
+        <details class="faq">
+          <summary>采集后样本可以常温放置多久？</summary>
+          <div class="faq-body"><p>建议采集完成后尽快进入低温暂存环节。具体可接受时长与样本类型、环境温度相关，系统配套清单中列出了参考时限与操作提醒，便于现场执行。</p></div>
+        </details>
+        <details class="faq">
+          <summary>编号记录是否需要额外软件？</summary>
+          <div class="faq-body"><p>不强制。系统提供纸质记录模板与二维码编号位，可按团队习惯手工记录。若已有信息管理系统，也可将系统编号直接导入既有表单。</p></div>
+        </details>
+        <details class="faq">
+          <summary>如何申请试用与批量配置？</summary>
+          <div class="faq-body"><p>可通过页面下方联系方式预约技术顾问，说明使用场景与预计规模，我们会提供样品套件与配置建议，并协助完成首次流程演练。</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" id="contact" aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">让样本回收链路更清晰、更稳妥</h2>
+          <p>留下需求，我们会在一个工作日内联系，提供适合团队规模的 jing液收集系统沈芙 配置建议与操作清单。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" type="button" id="copyBtn">复制咨询链接</button>
+          <a class="btn btn-ghost" href="#products">返回方案列表</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="logo-mark" aria-hidden="true">沈</span>jing液收集系统沈芙</div>
+        <p>专注生物样本的洁净采集、低温暂存与可追溯交付，为实验室与检测机构提供稳定可靠的收集方案。</p>
+      </div>
+      <div>
+        <h4>方案导航</h4>
+        <ul>
+          <li><a href="#overview">系统概览</a></li>
+          <li><a href="#features">核心能力</a></li>
+          <li><a href="#process">回收流程</a></li>
+          <li><a href="#products">方案产品</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持服务</h4>
+        <ul>
+          <li><a href="#scene">应用场景</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">预约技术顾问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系信息</h4>
+        <ul>
+          <li>服务热线：400-820-6688</li>
+          <li>工作时间：周一至周六 09:00–18:00</li>
+          <li>服务区域：中国大陆</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 jing液收集系统沈芙 · 生物样本洁净管理方案</span>
+      <span>更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  if(navToggle && nav){
+    navToggle.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    nav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        nav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      });
+    });
+  }
+
+  // Active anchor highlight
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#mainNav a'));
+  function updateActive(){
+    var pos = window.scrollY + 140;
+    var current = sections[0] ? sections[0].id : '';
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s.id; });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // Back to top
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // Copy link
+  var copyBtn = document.getElementById('copyBtn');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('咨询链接已复制到剪贴板'); },
+          function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        showToast('复制失败，请手动复制地址栏链接');
+      }
+    });
+  }
+
+  // Likes
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var numEl = btn.querySelector('.like-num');
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      numEl.textContent = liked ? base + 1 : base;
+      var icon = btn.querySelector('span[aria-hidden="true"]');
+      if(icon) icon.textContent = liked ? '♥' : '♡';
+      if(liked) showToast('已标记该方案产品');
+    });
+  });
+
+  // Product filter
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var grid = document.getElementById('productGrid');
+  var products = Array.prototype.slice.call(document.querySelectorAll('.product'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var activeFilter = 'all';
+  var emptyEl = document.createElement('p');
+  emptyEl.className = 'filter-empty';
+  emptyEl.textContent = '没有找到匹配的方案产品，请尝试其他关键词。';
+  emptyEl.hidden = true;
+  grid.appendChild(emptyEl);
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    products.forEach(function(p){
+      var cat = p.getAttribute('data-cat') || '';
+      var name = (p.getAttribute('data-name') || '').toLowerCase();
+      var text = (p.textContent || '').toLowerCase();
+      var catOk = (activeFilter === 'all') || (cat === activeFilter);
+      var kwOk = !kw || name.indexOf(kw) !== -1 || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      p.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyEl.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      activeFilter = c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  if(searchBtn) searchBtn.addEventListener('click', applyFilter);
+  if(searchInput) searchInput.addEventListener('input', applyFilter);
+  if(searchInput) searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+})();
+</script>
+</body>
+</html>
